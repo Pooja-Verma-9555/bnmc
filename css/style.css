@@ -1,0 +1,305 @@
+body {
+    overflow-x: hidden;
+}
+
+.smi {
+    height: 35px;
+    width: 35px;
+    /*border:1px solid red;*/
+    background-color: white;
+    border-radius: 50%;
+    text-align: center;
+}
+
+.border-dotted-maroon {
+    border-bottom: 2px dotted maroon;
+}
+
+.border-dashed-maroon {
+    border-bottom: 2px dashed maroon;
+    border-top: 2px dashed maroon;
+}
+
+.text-maroon {
+    color: maroon;
+}
+
+
+.text-maroon1 {
+    color: maroon;
+}
+
+.text-maroon1:hover {
+    color: green !important;
+}
+.btn-maroon {
+    background-color: maroon;
+    color: white;
+}
+
+.btn-maroon:hover {
+    background-color: maroon;
+    color: white;
+}
+
+.bg-maroon {
+    background-color: maroon;
+}
+
+.mbox {
+    max-height: 300px;
+    overflow: hidden;
+}
+
+.bg-beige {
+    background-color: beige
+}
+
+.heading::after {
+    content: '';
+    height: 5px;
+    width: 50px;
+    background-color: green;
+    position: absolute;
+    margin-top: 45px;
+    left: 50%;
+}
+
+.heading::before {
+    content: '';
+    height: 2px;
+    width: 110px;
+    background-color: gray;
+    position: absolute;
+    left: 48%;
+    margin-top: 47px;
+}
+
+/* css for card */
+.one {
+    box-shadow: 5px 5px 10px gray;
+}
+
+/* end card css  */
+.pm {
+    height: 350px;
+    background: linear-gradient(90deg, rgba(150, 0, 0, 0.9), rgba(150, 0, 0, 0.9)), url(../images/9.jpg);
+    background-position: center;
+    background-size: cover;
+    color: white;
+}
+
+swiper-container {
+    width: 100%;
+    height: 100%;
+}
+
+swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    /*background:white;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    height: 120px;
+    width: 120px;
+    object-fit: cover;
+}
+
+.fa-solid {
+    text-align: justify;
+    font-size: 50px;
+    color: maroon;
+    margin-top: 15px;
+}
+
+.text-grey {
+    color: grey;
+    font-size: 30px;
+    margin-top: 0px;
+    text-align: center;
+    margin-left: 50px;
+}
+
+.sis {
+    height: 300px;
+    background: linear-gradient(90deg, rgba(150, 0, 0, 0.5), rgba(150, 0, 0, 0.5)), url(../images/9.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+/* testinomial css */
+  .sis1 {
+    min-height: 550px;
+    background: linear-gradient(90deg, rgba(150, 0, 0, 0.5), rgba(150, 0, 0, 0.5)), url(../images/9.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+   
+}
+swiper-container {
+    width: 100%;
+    height: 100%;
+}
+
+swiper-slide {
+    text-align: center;
+    font-size: 18px;
+ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+swiper-slide .ims {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+/* testinomial css end */
+/* footer css */
+.smi {
+    height: 35px;
+    width: 35px;
+    /*border:1px solid red;*/
+    background-color: white;
+    border-radius: 50%;
+    text-align: center;
+}
+
+/* footer css end */
+.sim {
+    height: 100px;
+    width: 100px;
+    border: 1px solid maroon;
+    border-radius: 50%;
+    text-align: center;
+    cursor: pointer;
+    transition: .3s;
+}
+.sim:hover {
+    background:#858383; 
+  
+}
+.count 
+{
+    margin-top: 20px;
+}
+swiper-container {
+    width: 100%;
+    height: 100%;
+}
+
+swiper-slide {
+    text-align: center;
+    font-size: 18px;
+ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+swiper-slide .ims {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.test {
+    height: 200px;
+    width: 200px;
+    border: 1px solid red;
+    border-radius: 50%;
+    text-align: center
+}
+
+.dropdown-item {
+    background-color: maroon;
+    color: white;
+}
+
+.box {
+    height: 300px;
+    max-width: 400px;
+    overflow: hidden;
+}
+
+.box img {
+    height: 100%;
+    transition: 0.4s ease-in;
+
+}
+
+.icon {
+    position: absolute;
+    margin-top: -50px;
+    margin-left: 20px;
+    color: white;
+    display: none;
+}
+
+.box:hover img {
+    transform: scale(1.1);
+    opacity: 0.7;
+}
+
+.box:hover .icon {
+    display: block;
+}
+
+.btne {
+    position: fixed;
+    top: 350px;
+    transform: rotate(90deg);
+    left: -50px;
+    animation: blink 2s infinite;
+}
+
+@keyframes blink {
+    0% {}
+
+    50% {
+        background-color: maroon;
+        color: white;
+    }
+
+    75% {
+        background-color: rgb(237, 183, 5);
+        color: maroon;
+    }
+
+    100% {
+        background-color: maroon;
+        color: white;
+    }
+}
+
+.btn-arrow {
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+}
+
+.ig img {
+    height: 350px;
+    width: 400px;
+    margin-top: 70px;
+
+}
+
+.cr-maroon {
+    background-color: maroon;
+    color: light;
+}
